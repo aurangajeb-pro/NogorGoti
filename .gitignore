@@ -1,4 +1,23 @@
-.venv/
+# Local settings and credentials
 .env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+
+# Editor and OS files
+.cph/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local database dumps. Keep only the reviewed SQL scripts.
+*.sql
+!/database/schema.sql
+!/database/demo.sql
