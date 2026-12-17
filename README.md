@@ -1,6 +1,14 @@
 # NogorGoti
 
-NogorGoti is a Dhaka public transport information prototype built as a CSE370 Database Management Systems team project. Riders need to know which stops a route serves, what a journey is listed to cost, and how that fare compares with what other riders paid. NogorGoti brings those records into one place and gives administrators tools to keep the catalog current and review submissions.
+NogorGoti is a local transport information system for Dhaka. Riders can check routes, compare fares, and share their experiences with buses, rickshaws, and taxis.
+
+## Why we built NogorGoti
+
+Many people in Dhaka rely on local transport because it is affordable and easy to find. When oversight is inconsistent, riders can struggle to get operators to address reckless driving, poor vehicle upkeep, or complaints about service. Women in particular face safety concerns that can go unheard.
+
+We wanted riders to have a stronger voice while keeping everyday travel affordable. The idea was to give passengers a way to push for better service without relying on a new government-run system that could raise fares.
+
+A rider can compare a quoted fare with what others paid, discuss a recurring problem in the forum, or rate a service and file a complaint. Our goal is for riders to recognize shared concerns and use their collective influence to encourage operators to earn their trust and keep their business.
 
 ## Product workflows
 
